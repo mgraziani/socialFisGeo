@@ -17,7 +17,12 @@ GRIGIO = (190, 196, 220)
 
 
 def font(nome, size):
-    return ImageFont.truetype(F + nome, size)
+    try:
+        return ImageFont.truetype(F + nome, size)
+    except OSError:  # Linux/cloud: font di ripiego
+        bold = "Bold" in nome or "Black" in nome
+        return ImageFont.truetype(
+            "/usr/share/fonts/truetype/liberation/LiberationSans-%s.ttf" % ("Bold" if bold else "Regular"), size)
 
 
 def _a_capo(d, testo, f, larghezza):

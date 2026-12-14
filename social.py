@@ -22,6 +22,7 @@ Comandi:
 """
 import datetime as dt
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -48,10 +49,14 @@ IG_MAX_TESTO, IG_MAX_HASHTAG, IG_MAX_IMMAGINI = 2200, 30, 10
 
 def env():
     out = {}
-    for line in (ROOT / ".env").read_text().splitlines():
-        if "=" in line and not line.lstrip().startswith("#"):
-            k, v = line.split("=", 1)
-            out[k.strip()] = v.strip()
+    f = ROOT / ".env"
+    if f.exists():
+        for line in f.read_text().splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                out[k.strip()] = v.strip()
+    for k in ("META_PAGE_TOKEN", "META_PAGE_ID", "META_IG_USER_ID"):
+        out.setdefault(k, os.environ.get(k, ""))  # nel cloud: variabili d'ambiente
     return out
 
 
@@ -76,6 +81,9 @@ def api(method, path, **kw):
 
 
 def notifica(testo):
+    if sys.platform != "darwin":
+        print("NOTIFICA:", testo)
+        return
     subprocess.run(["osascript", "-e",
                     f'display notification {json.dumps(testo)} with title "Social FisGeo"'],
                    check=False)
