@@ -1,0 +1,17 @@
+{
+  "titolo": "Seminario PerAPS – Napolitano, Quantum computing for jet physics at the LHC",
+  "quando": "2026-11-18 18:00",
+  "facebook": {
+    "testo": "Giovedì 19 novembre alle 15:00, in Aula C del Dipartimento di Fisica e Geologia, per il ciclo di seminari PerAPS 2026, Fabrizio Napolitano presenterà il seminario \"Quantum and quantum inspired computing for jet physics at the LHC\".\n\nI jet, getti collimati di adroni prodotti in abbondanza a LHC, sono tra gli strumenti principali degli esperimenti per le misure di precisione e la ricerca di nuova fisica. Negli ultimi anni i metodi di machine e deep learning si sono affermati per la loro classificazione; il calcolo quantistico si propone ora come nuovo paradigma, con architetture semplici ma espressive che potrebbero offrire vantaggi in termini di efficienza e interpretabilità.\n\nIl seminario introdurrà il calcolo quantistico per la fisica delle alte energie, presenterà un modello di quantum machine learning basato sulla rappresentazione del jet nel piano di Lund (LP2B) e alcune architetture \"quantum-inspired\" a reti tensoriali.\n\nTutte le informazioni sul ciclo PerAPS 2026: https://pacetti.fisgeo.unipg.it/PerAPS/\n\n#UniPG #Fisica",
+    "immagini": [
+      "card.jpg"
+    ]
+  },
+  "instagram": {
+    "tipo": "post",
+    "testo": "Un computer quantistico può aiutarci a leggere le collisioni di LHC? ⚛️\n\nI jet sono getti di particelle prodotti nelle collisioni di LHC: per classificarli oggi si usa il machine learning, ma il calcolo quantistico promette modelli più semplici e interpretabili.\n\n🎙️ Fabrizio Napolitano\n📌 Quantum and quantum inspired computing for jet physics at the LHC\n📅 Giovedì 19 novembre, ore 15:00\n📍 Aula C, Dipartimento di Fisica e Geologia\n🔗 Info sul ciclo PerAPS 2026: pacetti.fisgeo.unipg.it/PerAPS\n\n@unipg1308\n\n#Fisica #UniPG #Perugia #FisicaDelleParticelle #ParticlePhysics #QuantumComputing #LHC #MachineLearning #Seminario",
+    "immagini": [
+      "card.jpg"
+    ]
+  }
+}
